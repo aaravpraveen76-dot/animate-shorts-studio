@@ -1,0 +1,16 @@
+{
+  "names": "Hollow Creek Brookvale Hale Walter June",
+  "pitch_as": {
+    "ECHO": "YOU"
+  },
+  "voices": {
+    "NARRATOR": "A calm, serious American man in his early thirties with a clear, warm, medium-low voice, like a documentary narrator telling a true story to one listener. Crisp, careful diction, every word fully pronounced. Conversational pace, with natural pauses at commas and full stops.",
+    "YOU": "A young American man in his early twenties with a natural, slightly soft, ordinary voice.",
+    "ECHO": "A young American man in his early twenties with a natural, slightly soft, ordinary voice.",
+    "MOM": "A warm American woman in her fifties with a soft, slightly husky, motherly voice.",
+    "HALE": "A gentle American man in his seventies with a thin, slightly shaky, kind grandfatherly voice.",
+    "TOM": "A young American man in his early twenties with a light, ordinary voice.",
+    "ANCHOR": "A polished middle-aged American male television news anchor with a smooth, deep broadcast voice.",
+    "ALERT": "A calm, flat, emotionless American female voice reading an official emergency broadcast."
+  }
+}

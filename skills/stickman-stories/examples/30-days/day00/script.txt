@@ -1,0 +1,47 @@
+[shot night_door]
+[act Warm and loving, but a little too calm, like a recording.]
+MOM: Sweetie? It's Mom. Open the door.
+[shot you_scared]
+In thirty days, that won't be your mom.
+[shot news]
+This morning, live on Channel Six, the news anchor stopped mid-sentence.
+[act Polished news delivery, then trailing off, lost.]
+ANCHOR: Officials in Hollow Creek say the situation is... {is|is...}
+[act Quiet, confused, frightened, almost a whisper.]
+ANCHOR: I'm sorry. Who... who am I?
+[shot news_lost]
+He stared at his own name like he'd never seen it.
+[shot you_couch]
+Ten minutes later, every phone in the city went off.
+[shot alert]
+[act Flat, official, emotionless emergency broadcast.]
+ALERT: Emergency alert. A fast-spreading illness has been confirmed in Hollow Creek. Projected arrival in Brookvale: thirty days.
+[shot map]
+Hollow Creek is four hundred miles north. Twelve thousand people live there.
+[shot halden]
+Today, nobody there answers the phone.
+[shot report]
+Leaked reports describe three stages.
+[shot stage1]
+First, you forget. Names. Faces. Yourself.
+[shot stage2]
+Then you go quiet. You stop talking, and you just listen.
+[shot stage3]
+Then you speak again. But only in voices you've heard.
+[shot call_mom]
+Your phone rings. It's Mom.
+[shot mom]
+[act Serious and tender, a mother's promise, slowing on the last words.]
+MOM: Sweetie, promise me something. If I ever call you, and I sound wrong... don't open the door.
+[shot calendar]
+You have thirty days to get ready.
+[shot hale_house]
+But your neighbor, Mister Hale, came back from Hollow Creek last month.
+His curtains haven't opened since.
+[pause 0.5]
+[shot endcard]
+[act Calm and serious, asking the viewer directly.]
+Day one. What do you do first?
+Option A: stock up, before the shelves are empty.
+Option B: find out what's wrong with Mister Hale.
+Comment A or B.

@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.env
+.DS_Store
+# generated per episode
+**/voice.wav
+**/voice_lines/
+**/voice.lines.json
+**/voice.captions.txt
+**/words.json
+**/render*.mp4
+**/_mix.wav
+**/still_*.png
+**/*_sheet.png

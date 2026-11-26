@@ -1,0 +1,53 @@
+[shot hale_still]
+Today, you find out what happened to your neighbor. Tonight, he comes to your door.
+[shot hale_house]
+Day one. Mister Hale's car is in the driveway. His mail is piling up.
+[shot hale_wave]
+For twelve years, he waved at you every morning.
+[shot hale_house]
+Since he came back from Hollow Creek, his curtains haven't opened.
+[shot knock]
+You knock. Nothing. Just the TV. The same commercial, over and over.
+[shot door_open]
+The door's unlocked.
+[shot table]
+The table is set for two. Two cold cups of coffee.
+[shot photo]
+His wife died four years ago.
+[shot hale_kitchen]
+[act Slow and quiet, letting the strange detail land.]
+He's in the kitchen. Making a third cup.
+[shot you_talk]
+[act Careful and gentle, a little nervous.]
+YOU: Mister Hale? It's me. From next door.
+[shot hale]
+[act Friendly and gentle, but lost, like an old man who misplaced something.]
+HALE: Oh. Hello there. Have you seen my wife? She was just here.
+[shot hale_smile]
+He's smiling. He doesn't know your name. Or his own.
+[shot fridge]
+On the fridge, in his handwriting: "My name is Walter. I live here. Don't open the door at night."
+[shot fridge2]
+Under it, in shakier writing: "They know my voice now."
+[shot ticket]
+On the counter, a bus ticket from Hollow Creek. Nineteen days old.
+[shot you_think_hale]
+The alert said thirty days away. So they're either wrong... or lying.
+[shot behind_you]
+Behind you, he's stopped moving. He's listening.
+[shot door_close]
+You back out slowly. And close the door.
+[shot night_clock]
+Two in the morning. Someone knocks.
+[shot night_door]
+[act Careful and gentle, a little nervous, exactly like before, but hollow.]
+ECHO: Mister Hale? It's me. From next door.
+[shot you_scared]
+It's your voice.
+[pause 0.5]
+[shot endcard]
+[act Slow, calm and serious, asking the viewer directly, with a pause after the first sentence.]
+It's two in the morning. What do you do?
+Option A: stay silent until morning.
+Option B: look through the peephole.
+Comment A or B.

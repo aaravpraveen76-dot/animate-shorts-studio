@@ -1,0 +1,34 @@
+[act Steady, letting the last words sink in.]
+Your car just went off a {bridge|bridge...} into a lake. You have about sixty seconds.
+[pause 0.7]
+[act Matter-of-fact, explaining a common mistake.]
+Most people grab their phone and call for help. But by the time someone {answers|answers...} you're already underwater.
+[act Quiet and matter-of-fact.]
+So you push the door.
+[pause 0.35]
+[act Grave, stressing the weight.]
+It won't move. The lake is pressing on {it|it,} with the weight of a small car.
+[act Even, explaining.]
+Some people say wait. Let the car fill up, and the door will open.
+[pause 0.3]
+[act Grim, a quiet warning.]
+It will. But by {then|then...} you've been holding your breath in the dark for a full minute.
+[pause 0.8]
+[act A small lift, quietly confident.]
+Here's what actually works.
+[pause 0.5]
+[act Clear and firm, giving an instruction.]
+{Seatbelt|Seat belt} off.
+[pause 0.3]
+[act Clear and firm, with quiet urgency.]
+Window down, right now, while the electrics still work.
+[act Clear and firm, giving instructions, stressing never.]
+If it's stuck, break it. Hit the corner of the side window with something hard. Never the windshield. That one is built not to shatter.
+[act Firm, then a little hopeful.]
+Kids out first. Then you, straight up toward the light.
+[pause 0.9]
+[act Calm, a quiet relief.]
+The whole thing takes under a minute.
+[pause 0.5]
+[act Serious and low, a sobering last thought.]
+The people who don't make it usually spent that minute on the phone.

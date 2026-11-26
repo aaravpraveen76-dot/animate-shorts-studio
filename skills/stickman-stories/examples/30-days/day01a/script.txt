@@ -1,0 +1,55 @@
+[shot parking_turn]
+Today, a stranger is going to hear your keys. And turn around.
+[shot store]
+Day one. Six in the morning. The store is already packed.
+[shot you_cart]
+You grab a cart, and you stick to the list.
+[shot cart_bad]
+Chips, soda and frozen pizza won't work,
+[pause 0.08]
+[shot water_aisle]
+so you grab water. One gallon per person, per day. Thirty days, thirty gallons.
+[shot water]
+Tonight, you fill every bottle, every pot, and the bathtub, for washing and flushing.
+[shot food_bad]
+Bread, milk and fresh meat won't last,
+[pause 0.08]
+[shot food_grab]
+so you grab rice, beans and canned fish. Peanut butter and oats too.
+[shot kit_bad]
+Your phone won't work when the towers go down,
+[pause 0.08]
+[shot kit]
+so you grab batteries, a hand-crank radio and a first-aid kit.
+[shot cash]
+Card machines won't work without power, so you pull out cash.
+[shot aisle_tom]
+In aisle nine, a worker stacks the same can. Over. And over.
+[shot tom]
+[act Polite and confused, like waking from a dream.]
+TOM: Excuse me... do I work here?
+[shot nametag]
+His name tag says Tom. He stares at it like it belongs to someone else.
+[shot walk_out]
+Running would make people look, so you walk. You pay cash, and you leave.
+[shot parking]
+In the parking lot, a woman stands perfectly still beside your car. Listening.
+[shot keys]
+Your keys jingle.
+[shot parking_turn]
+Her head snaps toward you.
+[shot drive]
+You lock the doors and drive. You don't look back.
+[shot count]
+That night, you count. Water for nine days. Food for twelve.
+[shot calendar29]
+Twenty-nine days left.
+[shot you_think]
+But the alert said thirty days away. So why is it already here?
+[pause 0.5]
+[shot endcard]
+[act Calm and serious, asking the viewer directly.]
+Day two. What do you do next?
+Option A: make your home safe.
+Option B: find out who the woman in the parking lot was.
+Comment A or B.
