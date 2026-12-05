@@ -14,6 +14,7 @@ one by copying (or symlinking) its folder into `~/.claude/skills/`.
 | Skill | Style | Status |
 |---|---|---|
 | [`stickman-stories`](skills/stickman-stories) | 2D flat-vector story Shorts and explainers (skia-python) | **Working**: 3-episode example series |
+| [`roblox-stories`](skills/roblox-stories) | narrated Roblox story Shorts ("In this town, ...") filmed in real Roblox Studio over MCP, finished with OpenMontage | **Test stage**: one-place example |
 | `lowpoly-3d` | low-poly 3D scenes (Blender, scripted) | Planned |
 | `blocky-3d` | blocky avatar characters in the style of popular block-building games (Blender) | Planned |
 | `whatif-3d` | semi-realistic 3D "what happens if..." explainers | Planned |
@@ -32,6 +33,12 @@ one by copying (or symlinking) its folder into `~/.claude/skills/`.
 ### 1. stickman-stories (done)
 Flat 2D, drawn in code. Two looks: story (chest-up characters, evidence inserts, muted palette) and explainer
 (bright full-body character, HUD meters).
+
+### roblox-stories (test stage)
+Real Roblox, not a look-alike: Claude builds the place and cast in a separate filming place by code, poses every
+frame from the voice's word times and captures it through Roblox Studio's built-in MCP server. Directing know-how is
+the vendored MIT guide `roblox-in-this-town`; voice, word times and sound reuse stickman-stories; OpenMontage
+(AGPL-3.0, cloned by `setup.sh`, not bundled) mixes and burns the captions. Next: a full multi-place episode.
 
 ### 2. lowpoly-3d
 Blender in background mode, driven by Python: a scene file per set, low-poly characters built from primitives
@@ -58,3 +65,5 @@ and cutaway shaders, dramatic close-ups. The heaviest renders. Named after the f
 MIT, see [LICENSE](LICENSE). Bundled fonts are under the SIL Open Font License (each font's OFL text is in
 `skills/*/scripts/fonts/`). Voice and speech models are downloaded on first use under their own licences
 (Qwen3-TTS: Apache 2.0, Whisper: MIT).
+`skills/roblox-stories/vendor/roblox-in-this-town/` is third-party (MIT, its own LICENSE). OpenMontage (AGPL-3.0) is
+not included; `setup.sh` clones it.
