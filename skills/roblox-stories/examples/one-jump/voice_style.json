@@ -1,0 +1,7 @@
+{
+ "target_hz": 190,
+ "opening": 0.6,
+ "pace": 4.8,
+ "slowest": 0.85,
+ "breath": 0.08
+}

@@ -6,7 +6,7 @@ description: Make narrated vertical (1080x1920) Roblox story Shorts, such as "In
 # Roblox stories
 
 ```
-story -> script.txt -> voice.py -> words.py -> scene.luau + episode.py -> render.py stills -> render.py full
+story -> script.txt -> voice.py -> narrator_style.py -> words.py -> scene.luau + episode.py -> render.py stills -> render.py full
       -> sounds.py -> finish.py (OpenMontage) -> QA -> final.mp4
 ```
 
@@ -38,6 +38,10 @@ The user approves three times: the script, the first place (5-15 s), the final v
 ## House rules
 - Never more than **2 seconds** of dead hold (overrides the vendored guide's 3 s).
 - Voices: Qwen VoiceDesign via `voice.py`. Word times: Whisper via `words.py`.
+- **The narrator sound (user-approved):** a young, casual designed male voice, sped up (not pitch-shifted) to a
+  median of about 190 Hz, with the opening phrases slowed a little (x0.85-0.88, +0.08 s pauses) because the
+  model rushes them. `narrator_style.py` does this between `voice.py` and `words.py`. Never lower the pitch of
+  part of the line to fix pacing: the user heard that as a different voice. Fix pacing with tempo and pauses only.
 - Run the QA checklist (`../stickman-stories/references/qa-checklist.md`) before calling a video done.
 - Studio stays **visible** on screen while rendering; close it before OpenMontage renders on an 8 GB machine.
 - Fill the background: a landmark closing the far end of the street, hills and clouds, both sides dressed,
@@ -51,7 +55,8 @@ The user approves three times: the script, the first place (5-15 s), the final v
 3. `export ROBLOX_FILM_PLACE=<place id>`. On Windows also set `STUDIO_MCP_BIN` to Studio's `StudioMCP` executable.
 
 ## Making an episode
-A series is a folder with `cast.json` (voice descriptions, see stickman-stories) and `voice_pitch.json`; each
+A series is a folder with `cast.json` (voice descriptions, see stickman-stories), `voice_pitch.json` and
+`voice_style.json` (the narrator speed-up, written on the first run of `narrator_style.py`); each
 episode is a subfolder:
 
 ```
@@ -66,7 +71,8 @@ my-series/
 ```bash
 TTS=~/.cache/stickman-stories/tts/bin/python ANIM=~/.cache/stickman-stories/anim/bin/python
 OMPY=~/.cache/roblox-stories/OpenMontage/.venv/bin/python
-$TTS -I ../stickman-stories/scripts/voice.py my-series/ep01/script.txt my-series/ep01/voice.wav
+$TTS -I ../stickman-stories/scripts/voice.py my-series/ep01/script.txt my-series/ep01/voice.wav --beat .16 --flow .16
+$ANIM -I scripts/narrator_style.py my-series/ep01         # sped-up narrator; keeps voice_raw.wav
 $ANIM -I scripts/words.py my-series/ep01                 # words.json; stops if a word differs
 $ANIM scripts/render.py my-series/ep01 stills             # ~10 frames; look at them, fix, repeat
 $ANIM scripts/render.py my-series/ep01 full               # background; ~1.2 s/frame; -> picture.mp4

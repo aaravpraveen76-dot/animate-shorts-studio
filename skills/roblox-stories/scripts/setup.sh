@@ -16,6 +16,8 @@ mkdir -p "$ROOT"
 
 if [[ "$WHAT" == voice || "$WHAT" == all ]]; then
   bash "$HERE/../../stickman-stories/scripts/setup.sh" all
+  ANIM="${STICKMAN_HOME:-$HOME/.cache/stickman-stories}/anim/bin/python"
+  if command -v uv >/dev/null; then uv pip install -q --python "$ANIM" librosa; else "$ANIM" -m pip install -q librosa; fi  # narrator_style.py
 fi
 if [[ "$WHAT" == finish || "$WHAT" == all ]]; then
   if [[ ! -d "$OM/.git" ]]; then
